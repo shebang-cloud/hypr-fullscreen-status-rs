@@ -14,6 +14,12 @@ pub enum Error {
     #[error("MissingArgument {0}")]
     MissingArgument(String),
 
+    #[error("MissingEnv {0}")]
+    MissingEnv(&'static str),
+
+    #[error(transparent)]
+    Json(#[from] serde_json::Error),
+
     #[error(transparent)]
     IO(#[from] std::io::Error),
 

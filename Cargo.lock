@@ -217,6 +217,8 @@ dependencies = [
  "clap",
  "hyprland",
  "itertools",
+ "serde",
+ "serde_json",
  "thiserror",
 ]
 
